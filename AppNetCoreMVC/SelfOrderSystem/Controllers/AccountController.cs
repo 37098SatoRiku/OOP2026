@@ -17,7 +17,7 @@ public class AccountController : Controller {
     private readonly IPasswordHasher<StaffUser> _hasher;
 
     public AccountController(AppDbContext db,
-        IPasswordHasher<StaffUser> hasher) {
+        IPasswordHasher<StaffUser> hasher) { 
         _db = db;
         _hasher = hasher;
     }
